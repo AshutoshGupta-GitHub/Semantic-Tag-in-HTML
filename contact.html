@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us - DevConf 2026</title>
+</head>
+<body>
+
+    <header>
+        <h1>Contact Us</h1>
+        <nav>
+            <a href="index.html">Home</a> | 
+            <a href="speakers.html">Speakers</a> | 
+            <a href="register.html">Register</a> | 
+            <a href="contact.html">Contact</a> | 
+            <a href="faq.html">FAQ</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <section>
+            <h2>Get in Touch</h2>
+            <address>
+                <strong>DevConf Headquarters</strong><br>
+                123 Tech Park, Andheri East<br>
+                Mumbai, Maharashtra, 400069<br>
+                India<br><br>
+                Phone: <a href="tel:+919876543210">+91 98765 43210</a><br>
+                Email: <a href="mailto:support@devconf.com">support@devconf.com</a>
+            </address>
+            <br>
+            <!-- <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.7925761866!2d72.877!3d19.076!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTnCsDA0JzMzLjYiTiA3MsKwNTInMzcuMiJF!5e0!3m2!1sen!2sin!4v1600000000000!5m2!1sen!2sin" 
+                width="600" 
+                height="450" 
+                style="border:0;" 
+                allowfullscreen="" 
+                loading="lazy" 
+                title="Google Map">
+            </iframe> -->
+        </section>
+
+        <hr>
+
+        <section>
+            <h3>Send a Message</h3>
+            <form action="/submit-contact" method="POST">
+                
+                <label for="c-name">Name:*</label><br>
+                <input type="text" id="c-name" name="contact_name" required minlength="2"><br><br>
+
+                <label for="c-email">Email:*</label><br>
+                <input type="email" id="c-email" name="contact_email" required><br><br>
+
+                <label for="c-subject">Subject:</label><br>
+                <select id="c-subject" name="subject">
+                    <option value="general">General Inquiry</option>
+                    <option value="sponsorship">Sponsorship</option>
+                    <option value="speaking">Speaking Opportunity</option>
+                    <option value="tickets">Ticket Support</option>
+                    <option value="other">Other</option>
+                </select><br><br>
+
+                <label for="c-message">Message:*</label><br>
+                <textarea id="c-message" name="message" rows="8" cols="50" required maxlength="2000"></textarea><br><br>
+
+                <fieldset>
+                    <legend>Preferred Contact Method</legend>
+                    <input type="radio" id="contact-email" name="pref_method" value="email" checked>
+                    <label for="contact-email">Email</label>
+                    
+                    <input type="radio" id="contact-phone" name="pref_method" value="phone">
+                    <label for="contact-phone">Phone</label>
+
+                    <input type="radio" id="contact-either" name="pref_method" value="either">
+                    <label for="contact-either">Either</label>
+                </fieldset>
+                <br>
+
+                <label for="c-time">Best Time to Call:</label>
+                <input type="time" id="c-time" name="best_time">
+                <br><br>
+
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+        
+        <br>
+        
+        <aside>
+            <h4>Follow Us</h4>
+            <ul>
+                <li><a href="#">LinkedIn</a></li>
+                <li><a href="#">Twitter</a></li>
+                <li><a href="#">Instagram</a></li>
+            </ul>
+        </aside>
+
+    </main>
+
+    <hr>
+    <footer>
+        <small>&copy; 2026 DevConf. All rights reserved.</small>
+    </footer>
+
+</body>
+</html>

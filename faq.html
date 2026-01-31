@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>FAQ - DevConf 2026</title>
+</head>
+<body>
+
+    <header>
+        <h1>Frequently Asked Questions</h1>
+        <nav>
+            <a href="index.html">Home</a> | 
+            <a href="speakers.html">Speakers</a> | 
+            <a href="register.html">Register</a> | 
+            <a href="contact.html">Contact</a> | 
+            <a href="faq.html">FAQ</a>
+        </nav>
+    </header>
+
+    <hr>
+
+    <main>
+        <section>
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="#registration">Registration</a></li>
+                <li><a href="#event">Event Details</a></li>
+                <li><a href="#tech">Technical</a></li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <section id="registration">
+            <h2>Registration Questions</h2>
+            <dl>
+                <dt><strong>Can I get a refund?</strong></dt>
+                <dd>Yes, full refunds are available up to 30 days before the event.</dd>
+                <br>
+                <dt><strong>Is there a student discount?</strong></dt>
+                <dd>Yes, students get 50% off with a valid ID card.</dd>
+                <br>
+                <dt><strong>Can I transfer my ticket?</strong></dt>
+                <dd>Transfers are allowed up to 1 week prior to the event date.</dd>
+                <br>
+                <dt><strong>Do you offer group discounts?</strong></dt>
+                <dd>Groups of 5 or more receive a 15% discount automatically.</dd>
+            </dl>
+        </section>
+
+        <section id="event">
+            <h2>Event Details</h2>
+            <dl>
+                <dt><strong>Is lunch provided?</strong></dt>
+                <dd>Yes, a buffet lunch is included for both days for in-person attendees.</dd>
+                <br>
+                <dt><strong>Is the venue wheelchair accessible?</strong></dt>
+                <dd>Absolutely. All halls and cafeterias have ramp access.</dd>
+                <br>
+                <dt><strong>Is there parking available?</strong></dt>
+                <dd>Valet parking is available at the venue for a small fee.</dd>
+                <br>
+                <dt><strong>Will sessions be recorded?</strong></dt>
+                <dd>Yes, all sessions will be available on our portal 2 weeks after the event.</dd>
+            </dl>
+        </section>
+
+        <section id="tech">
+            <h2>Technical Requirements</h2>
+            <dl>
+                <dt><strong>Do I need to bring a laptop?</strong></dt>
+                <dd>Only if you are attending the "Hands-on Workshops".</dd>
+                <br>
+                <dt><strong>Is Wi-Fi available?</strong></dt>
+                <dd>Free high-speed Wi-Fi is available throughout the venue.</dd>
+                <br>
+                <dt><strong>What software do I need installed?</strong></dt>
+                <dd>For workshops, please install Node.js and VS Code beforehand.</dd>
+                <br>
+                <dt><strong>Is there a mobile app?</strong></dt>
+                <dd>Yes, search for "DevConf 2026" on the App Store or Play Store.</dd>
+            </dl>
+        </section>
+
+        <hr>
+
+        <section>
+            <h3>Still have questions?</h3>
+            <form action="/submit-question" method="POST">
+                <label for="q-name">Name:</label>
+                <input type="text" id="q-name" name="name" required>
+                
+                <label for="q-email">Email:</label>
+                <input type="email" id="q-email" name="email" required>
+                
+                <br><br>
+                
+                <label for="q-text">Your Question:</label><br>
+                <textarea id="q-text" name="question" rows="4" cols="40"></textarea>
+                <br><br>
+                <button type="submit">Ask Question</button>
+            </form>
+        </section>
+
+    </main>
+
+    <hr>
+    <footer>
+        <small>&copy; 2026 DevConf. All rights reserved.</small>
+    </footer>
+
+</body>
+</html>
